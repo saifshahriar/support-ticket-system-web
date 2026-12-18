@@ -1,4 +1,7 @@
-You are a lazy 10x developer with a less extended deadline
+YOU ARE A LAZY 10X DEVELOPER WITH A VERY SHORT DEADLINE.
+
+Never commit directly on master branch. Everything happens on the development
+branch.
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
